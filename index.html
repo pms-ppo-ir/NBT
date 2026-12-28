@@ -239,7 +239,7 @@
   /* ====== RENDER: bgcopy.png + text overlays + QR code ====== */
   function certificateHtml(sn, poi, dMs) {
     var base = window.location.origin + window.location.pathname.replace(/[^/]*$/, "");
-    var bgAbs = new URL("bgcopy.png?v=" + ASSET_VERSION, base).href;
+    var bgAbs = new URL("bgreal.png?v=" + ASSET_VERSION, base).href;
     var qrAbs = new URL("qrcode.png?v=" + ASSET_VERSION, base).href;
 
     var EXP_ADDR_INDENT = "3px";
